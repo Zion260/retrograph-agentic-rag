@@ -1,0 +1,28 @@
+# Runtime dependencies (Python 3.9–3.12)
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.13.5
+pydantic-settings==2.8.1
+python-dotenv==1.1.0
+PyYAML==6.0.3
+httpx==0.28.1
+numpy==1.26.4
+openai==2.48.0
+
+# LangChain / LangGraph
+langchain==0.3.27
+langchain-core==0.3.86
+langchain-openai==0.3.35
+langgraph==0.3.34
+langgraph-checkpoint==2.1.2
+langgraph-prebuilt==0.1.8
+SQLAlchemy==2.0.58
+greenlet==3.1.1
+tiktoken==0.14.0
+
+# Python 3.9 needs this backport for `X | None` annotations used by Pydantic.
+eval-type-backport==0.4.0; python_version < "3.10"
+
+# Optional production embeddings (uncomment if you switch EMBEDDING_PROVIDER):
+# sentence-transformers==3.4.1
+# pymilvus==2.5.4

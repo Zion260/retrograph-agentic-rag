@@ -1,0 +1,9 @@
+.venv
+.pytest-tmp
+.eval-tmp
+.edge-profile*
+.pw-tmp
+data/*.db*
+__pycache__
+.git
+screenshot-*.png

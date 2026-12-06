@@ -1,0 +1,26 @@
+{"query": "七天无理由退货的条件是什么", "relevant_docs": ["kb-return-001"], "relevant_sections": ["七天无理由退货"]}
+{"query": "退款一般多久到账", "relevant_docs": ["kb-return-001"], "relevant_sections": ["退款到账时间"]}
+{"query": "商品有质量问题还能换吗", "relevant_docs": ["kb-return-001"], "relevant_sections": ["质量问题退换"]}
+{"query": "退货运费谁承担", "relevant_docs": ["kb-return-001"], "relevant_sections": ["七天无理由退货", "退换货办理流程"]}
+{"query": "满多少钱包邮", "relevant_docs": ["kb-shipping-001"], "relevant_sections": ["运费与包邮规则"]}
+{"query": "付款后多久发货", "relevant_docs": ["kb-shipping-001"], "relevant_sections": ["发货时效"]}
+{"query": "发货后还能改地址吗", "relevant_docs": ["kb-shipping-001", "kb-order-001"], "relevant_sections": ["修改地址与拦截", "修改地址与电话"]}
+{"query": "电子发票怎么申请", "relevant_docs": ["kb-payment-001"], "relevant_sections": ["电子发票"]}
+{"query": "增值税专票需要什么资料", "relevant_docs": ["kb-payment-001"], "relevant_sections": ["电子发票"]}
+{"query": "价保规则是几天", "relevant_docs": ["kb-payment-001", "kb-promo-001"], "relevant_sections": ["价保规则", "价格保护"]}
+{"query": "会员积分怎么抵扣", "relevant_docs": ["kb-member-001"], "relevant_sections": ["积分规则"]}
+{"query": "黄金会员有什么权益", "relevant_docs": ["kb-member-001"], "relevant_sections": ["会员等级"]}
+{"query": "耳机续航时间多长", "relevant_docs": ["kb-airpro2-001"], "relevant_sections": ["续航与充电"]}
+{"query": "耳机降噪怎么切换", "relevant_docs": ["kb-airpro2-001"], "relevant_sections": ["降噪与通透模式"]}
+{"query": "耳机可以戴着运动吗", "relevant_docs": ["kb-airpro2-001"], "relevant_sections": ["防水与日常保养"]}
+{"query": "笔记本有几个雷电接口", "relevant_docs": ["kb-laptop-001"], "relevant_sections": ["接口与扩展"]}
+{"query": "笔记本保修几年", "relevant_docs": ["kb-laptop-001"], "relevant_sections": ["常见问题"]}
+{"query": "手表能戴着游泳吗", "relevant_docs": ["kb-watch-001"], "relevant_sections": ["防水与佩戴"]}
+{"query": "手表多久充一次电", "relevant_docs": ["kb-watch-001"], "relevant_sections": ["续航与充电"]}
+{"query": "咖啡机怎么清洗", "relevant_docs": ["kb-coffee-001"], "relevant_sections": ["清洁与保养"]}
+{"query": "咖啡机可以用胶囊吗", "relevant_docs": ["kb-coffee-001"], "relevant_sections": ["胶囊模式"]}
+{"query": "人体工学椅怎么安装", "relevant_docs": ["kb-chair-001"], "relevant_sections": ["安装说明"]}
+{"query": "智能门锁怎么录入指纹", "relevant_docs": ["kb-lock-001"], "relevant_sections": ["解锁与安全"]}
+{"query": "物流一直不更新怎么办", "relevant_docs": ["kb-order-001"], "relevant_sections": ["物流长时间不更新"]}
+{"query": "人工客服服务时间", "relevant_docs": ["kb-service-001"], "relevant_sections": ["服务时间与响应"]}
+{"query": "平台会索要验证码吗", "relevant_docs": ["kb-service-001"], "relevant_sections": ["隐私与数据保护"]}
